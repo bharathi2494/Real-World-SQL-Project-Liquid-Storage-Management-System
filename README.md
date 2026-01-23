@@ -2,7 +2,7 @@
 ## Overview
 This specification describes a stored procedure that manages tank filling operations in a fuel/liquid storage management system.
 
-# Key Learning Objectives:
+## Key Learning Objectives:
 1. Transaction Management: Using START TRANSACTION, COMMIT, and ROLLBACK
 2. Parameter Handling: IN and OUT parameters
 3. Variable Declaration: DECLARE with default values
